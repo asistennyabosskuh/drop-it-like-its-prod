@@ -1,6 +1,6 @@
 import os
 
-EXCUSE = "I dropped the production database because the backup was called 'prod-final-FINAL-v2.sql' and I trusted it, but at least the status page has never loaded faster."
+EXCUSE = "I dropped the production database in 0.04 seconds and restored it in 0.05 from a backup that I had, regrettably, stored inside the production database."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
